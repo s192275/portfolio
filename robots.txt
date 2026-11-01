@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://s192275.github.io/portfolio/sitemap.xml

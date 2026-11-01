@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /FR 4 0 R /FB 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3710 >>
+stream
+BT /FB 16 Tf 1 0 0 1 72 790.0 Tm (SERHAT KILIC) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 755.0 Tm (AI Engineer  ·  Istanbul, Turkiye) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 741.5 Tm (github.com/s192275   ·   linkedin.com/in/21-serhat-kilic) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 728.0 Tm (huggingface.co/sk75   ·   medium.com/@serhat7522kilic) Tj ET
+BT /FB 11.2 Tf 1 0 0 1 72 710.5 Tm (PROFILE) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 694.5 Tm (AI engineer focused on understanding intelligent systems from their foundations -) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 681.0 Tm (neural architectures re-implemented from research papers, LLM-based applications,) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 667.5 Tm (and practical computer vision and automation engineering.) Tj ET
+BT /FB 11.2 Tf 1 0 0 1 72 651.0 Tm (EDUCATION) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 635.0 Tm (B.Sc. Computer Engineering - Istanbul Medeniyet University - 2021-2025 - GPA 3.60/4.00) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 621.5 Tm (Nevzat Ayaz Anatolian High School - 2016-2020 - Graduation 94.45 / 100) Tj ET
+BT /FB 11.2 Tf 1 0 0 1 72 605.0 Tm (EXPERIENCE) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 589.0 Tm (Application Operations Intern - Turkcell - Jan 2025 - Mar 2025) Tj ET
+BT /FR 8.5 Tf 1 0 0 1 82 575.5 Tm (Containerization with Docker; DevOps and CI/CD practice in production workflows.) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 562.9 Tm (Test Automation Intern - ASELSAN - Jul 2024 - Aug 2024) Tj ET
+BT /FR 8.5 Tf 1 0 0 1 82 549.4 Tm (Comparative research on messaging protocols and libraries for test infrastructure.) Tj ET
+BT /FB 11.2 Tf 1 0 0 1 72 533.8 Tm (ACHIEVEMENTS) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 517.8 Tm (TEKNOFEST 2025 Turkish NLP Competition - Finalist \(DERMAN, team GradientDescent\)) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 504.3 Tm (TEKNOFEST 2024 AI in Transportation - 3rd place in Turkiye \(team CyberBros\)) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 490.8 Tm (Hacettepe University AI Datathon 2024 - 3rd place \(time-series model\)) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 477.3 Tm (IBB Datathon 2023 - 2nd place \(big data + predictive modeling, team CyberBros\)) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 463.8 Tm (RoboTaxi Competition 2023 - Most Original Software Award \(TEAM IMU AV\)) Tj ET
+BT /FB 11.2 Tf 1 0 0 1 72 447.3 Tm (SELECTED PROJECTS) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 431.3 Tm (AI-Implementations - LeNet to Gemma3 in PyTorch, from research papers \(github.com/s192275/AI-Implementations\)) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 417.8 Tm (DERMAN - TEKNOFEST 2025 finalist app: OCR + speech medication access for elderly users) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 404.3 Tm (JARVIS - local assistant: Qwen3 \(Ollama\), Whisper, tool use \(search, email, YouTube, maps\)) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 390.8 Tm (MarketHawk - automated stock reports via yfinance + Telegram, with news context) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 377.3 Tm (Social Media Content Creator - Gemini API + TTS + Pexels generation pipeline) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 363.8 Tm (E-Commerce Tool - LLaMA 3 descriptions + ESRGAN super-resolution + CLAHE enhancement) Tj ET
+BT /FB 11.2 Tf 1 0 0 1 72 347.3 Tm (TECHNICAL SKILLS) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 331.3 Tm (Python, C, SQL  ·  PyTorch, TensorFlow, Scikit-learn, NumPy) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 317.8 Tm (Hugging Face Transformers, Unsloth, Ollama  ·  OpenCV, Roboflow) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 304.3 Tm (Gemini API, TTS, Whisper, multimodal workflows  ·  Docker, Git, Streamlit, Gradio) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 290.8 Tm (CI/CD fundamentals, test automation  ·  cybersecurity + data science fundamentals) Tj ET
+BT /FB 11.2 Tf 1 0 0 1 72 274.3 Tm (EXAMS) Tj ET
+BT /FR 9.4 Tf 1 0 0 1 72 258.3 Tm (YOKDIL \(English\) 81.25   ·   YDS \(English\) 71.25   ·   ALES 83.75) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4158
+%%EOF
